@@ -50,6 +50,16 @@ export default {
         headers: { "content-type": "text/plain" }
       });
     }
+    // GetSongBPM backlink page (SplitEar Mashup API key verification, 2026-11-26)
+    if (url.pathname === "/backlink") {
+      return new Response(
+        '<!doctype html><html><head><title>phatgopher</title></head><body><p>BPM data by <a href="https://getsongbpm.com">GetSongBPM</a></p></body></html>',
+        {
+          status: 200,
+          headers: { "content-type": "text/html; charset=utf-8" },
+        }
+      );
+    }
     // Root is the default AI image endpoint
     if (url.pathname === "/") {
       try {
